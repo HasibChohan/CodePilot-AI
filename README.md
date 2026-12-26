@@ -182,7 +182,11 @@ and is not a distributed production-level rate limiter.
 
 Software Engineering Student | AI & Full Stack Development
 
-GitHub: https://github.com/HasibChohan
+GitHub: https://github.com/HasibChohan## 📸 Application Preview
+
+![CodePilot AI Dashboard](screenshots/codepilot-review.png)
+
+
 
 ---
 
