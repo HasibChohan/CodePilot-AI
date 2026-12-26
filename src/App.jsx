@@ -49,7 +49,7 @@ export default function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/review",
+        "https://code-pilot-ai-delta.vercel.app/api/review",
         {
           method: "POST",
           headers: {
